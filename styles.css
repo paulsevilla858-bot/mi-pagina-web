@@ -1,0 +1,60 @@
+/* Fondo general y tipografía */
+body {
+    background: linear-gradient(to bottom, #d8e9ff, #ffffff);
+    font-family: "Verdana", sans-serif;
+    margin: 30px;
+    padding: 20px;
+    color: #333;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    font-size: 2.6em;
+    color: #005c99;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+/* Subtítulo */
+h2 {
+    text-align: left;
+    color: #004a80;
+    margin-top: 40px;
+}
+
+/* Párrafo */
+p {
+    font-size: 1.2em;
+    color: #2c2c2c;
+    line-height: 1.6;
+    text-align: left;
+}
+
+/* Imagen con borde y sombra */
+img {
+  width: 300px;            /* Tamaño moderado */
+            max-width: 90%;          /* Evita que sea invasiva en pantallas pequeñas */
+            height: auto;            /* Mantiene proporción */
+            border-radius: 8px;
+}
+
+/* Lista estilizada */
+ul {
+    margin-top: 20px;
+    padding-left: 40px;
+    font-size: 1.1em;
+}
+
+li {
+    margin-bottom: 10px;
+    color: #003d66;
+}
+
+/* Video centrado */
+video {
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0 0 12px rgba(0, 0, 0, 0.25);
+}
